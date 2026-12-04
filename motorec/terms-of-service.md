@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Effective date** | 24 October 2026 |
-| **App** | MotoRec (Android) |
+| **Effective date** | 3 December 2026 |
+| **App** | MotoRec (Android and iOS) |
 | **Developer / contact** | undelalune · [support@undelalune.com](mailto:support@undelalune.com) |
 
 ---
@@ -61,12 +61,15 @@ Some features rely on third-party services, each governed by its own terms and p
 | Service | Provider | Terms |
 |---|---|---|
 | Speech model download | [Hugging Face](https://huggingface.co) | [Terms](https://huggingface.co/terms-of-service) |
-| Map tiles | [CARTO](https://carto.com) / [OpenStreetMap](https://www.openstreetmap.org) | [CARTO Terms](https://carto.com/legal/) |
-| Open track externally | External map app of your choice (e.g. Google Maps) | App's own terms |
+| Map tiles, Android | [CARTO](https://carto.com) / [OpenStreetMap](https://www.openstreetmap.org) | [CARTO Terms](https://carto.com/legal/) |
+| Maps, iPhone | Apple Maps (MapKit), part of iOS | [Apple Maps terms](https://www.apple.com/legal/internet-services/maps/) |
+| Open track externally, Android | External map app of your choice (e.g. Google Maps) | App's own terms |
 | Advertising (free version) | [Google AdMob](https://admob.google.com) | [Google Terms](https://policies.google.com/terms) |
-| In-app purchase | [Google Play Billing](https://play.google.com) | [Google Play Terms of Service](https://play.google.com/intl/en/about/play-terms/) |
+| Crash reporting and the ad-free period settings | [Firebase](https://firebase.google.com) (Crashlytics, Remote Config) | [Google Terms](https://policies.google.com/terms) |
+| In-app purchase and distribution, Android | [Google Play](https://play.google.com) | [Google Play Terms of Service](https://play.google.com/intl/en/about/play-terms/) |
+| In-app purchase and distribution, iPhone | [App Store](https://www.apple.com/app-store/) | [Apple Media Services Terms](https://www.apple.com/legal/internet-services/itunes/) |
 
-> **Advertising note:** The free version displays banner ads. Ad content is determined by Google; we do not control which specific ads are shown. You can remove ads permanently with the **"Remove ads"** in-app purchase.
+> **Advertising note:** The free version displays a banner ad at the bottom of the main screen, never in Android Auto or CarPlay. Ad content is determined by Google; we do not control which specific ads are shown. You can remove ads permanently with the **"Remove ads"** in-app purchase. For a period after installation the App runs without ads; its length is set by us, may change or end at any time, and does not create any entitlement.
 
 We are not responsible for these third-party services, their availability, or their content.
 
@@ -80,13 +83,13 @@ The App is free to use. It offers one optional purchase, **"Remove ads"**, which
 |---|---|
 | **What you get** | Banner ads are hidden. No other feature changes |
 | **Type** | A one-time purchase, not a subscription. Nothing recurring is charged |
-| **Where it applies** | The purchase is tied to your Google account, so it follows you to your other Android devices and survives a reinstall |
-| **Restoring it** | Automatic – the app asks Google Play about your purchases every time it starts, so there is nothing to restore by hand |
-| **Price and tax** | Shown in the app before you confirm, in your local currency and including any tax Google applies for your country |
+| **Where it applies** | The purchase is tied to your Google account on Android or your Apple Account on iPhone, so it follows you to your other devices on the same platform and survives a reinstall. It does not carry over between platforms: a purchase made on Android does not remove ads on an iPhone, and the other way round |
+| **Restoring it** | Automatic: the app asks the store about your purchases every time it starts. On iPhone there is also *Restore Purchase* in Settings, for when that is not enough |
+| **Price and tax** | Shown in the app before you confirm, in your local currency and including any tax the store applies for your country |
 
-The payment itself is handled by **Google Play**, not by us. We never see your card, your name, or your billing address – we only learn from Google whether the item is owned.
+The payment itself is handled by **Google Play** or the **App Store**, not by us. We never see your card, your name, or your billing address – we only learn from the store whether the item is owned.
 
-**Refunds.** Refunds are handled by Google Play under its own [refund policy](https://support.google.com/googleplay/answer/2479637); you can also write to us and we will help where we can. Nothing here limits the statutory rights you have as a consumer in your country of residence, including any right of withdrawal. If a purchase is refunded, charged back, or otherwise revoked by Google, the app will detect it on a following start and the ads will come back.
+**Refunds.** Refunds are handled by the store you bought from, under its own rules: Google Play's [refund policy](https://support.google.com/googleplay/answer/2479637), or Apple's, requested at [reportaproblem.apple.com](https://reportaproblem.apple.com). We cannot issue them ourselves, but you can write to us and we will help where we can. Nothing here limits the statutory rights you have as a consumer in your country of residence, including any right of withdrawal. If a purchase is refunded, charged back, or otherwise revoked by the store, the app will detect it on a following start and the ads will come back.
 
 **Availability.** We may change the price of the purchase, or stop offering it, at any time. That does not affect purchases already made. If we ever stop showing ads altogether, the purchase simply has nothing left to remove – you are not owed a refund for that.
 
